@@ -1,0 +1,31 @@
+{
+  "name": "Vidio TV",
+  "short_name": "Vidio TV",
+  "description": "Pembuat video promo produk 15 detik: zoom, teks, elemen PNG, unduh MP4.",
+  "lang": "id",
+  "start_url": "./vidio-tv.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#c8372d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
